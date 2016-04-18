@@ -4,13 +4,8 @@
 ![Packagist](https://github.com/SunnerLi/ImageSocket/blob/master/Image/logo.jpeg)</br>   
 
 The Android / Python plugin that can used to send the image rapidly.
-
-Demo
----------------------
-[![Packagist](https://github.com/SunnerLi/ImageSocket/blob/master/Image/TCP.jpg)]()
-[![Packagist](https://github.com/SunnerLi/ImageSocket/blob/master/Image/UDP.jpg)]()
-
-
+</br>   
+</br>    
 Abstract
 ---------------------
 This project provide a new class `ImageSocket`. As the usual, you can easily transfer the string.
@@ -18,6 +13,12 @@ But It's not easy to transfer the image with a few code. On the Android platform
 TCP & UDP two WiFi method to pass information. One the other hand, the python platform provide 
 socket pachage to receive the infomation. This project build a basic API that the developer can 
 transfer the image in a easy way!</br>   
+</br>   
+</br>    
+Demo
+---------------------
+[![Packagist](https://github.com/SunnerLi/ImageSocket/blob/master/Image/TCP.jpg)]()
+[![Packagist](https://github.com/SunnerLi/ImageSocket/blob/master/Image/UDP.jpg)]()
 </br>   
 </br>    
 Contain
