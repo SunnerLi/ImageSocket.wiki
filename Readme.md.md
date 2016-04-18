@@ -43,9 +43,10 @@ dependencies {
     compile 'com.sunner.imagesocket:imagesocket:0.0.1'
 }
 ```
-Please check the detail in the submodule readme.
+Please check the detail in the submodule readme.    
 </br>   
 </br>    
+  
 Make It Better 
 --------------------
 This project is the example that show how to use. You should go to the following link if you want to improve or add the new function to the ImageSocket plugin.
