@@ -45,8 +45,8 @@ Please check the detail in the submodule readme.
 Make It Better 
 --------------------
 This project is the example that show how to use. You should go to the following link if you want to improve or add the new function to the ImageSocket plugin.
-- [ Android Develop project ](https://github.com/SunnerLi/ImageSocket_Android/wiki)
-- [ Python Develop project  ](https://github.com/SunnerLi/ImageSocket_Python/wiki)    
+- [ Android Develop project ](https://github.com/SunnerLi/ImageSocket_Android)
+- [ Python Develop project  ](https://github.com/SunnerLi/ImageSocket_Python)    
 
 </br>   
 Contributer 
