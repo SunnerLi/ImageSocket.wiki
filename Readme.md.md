@@ -12,4 +12,16 @@ This project provide a new class `ImageSocket`. As the usual, you can easily tra
 But It's not easy to transfer the image with a few code. On the Android platform, Google provide 
 TCP & UDP two WiFi method to pass information. One the other hand, the python platform provide 
 socket pachage to receive the infomation. This project build a basic API that the developer can 
-transfer the image in a easy way!
+transfer the image in a easy way!</br>   
+</br>   
+Contain
+---------------------
+* Android_Example: There is one example to show how to send image
+* PC_Example: There're two python script show how to receive the image from phone
+
+Usage
+---------------------
+Please check the wiki in detail.
+- [ Android Send Image ](https://github.com/SunnerLi/ImageSocket_Android/wiki)
+- [Python Receive Image](https://github.com/SunnerLi/ImageSocket_Python/wiki)
+
