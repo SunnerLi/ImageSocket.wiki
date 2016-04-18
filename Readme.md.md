@@ -22,14 +22,14 @@ Contain
 </br>   
 </br>    
 Usage
----------------------
+---------------------    
 Please check the wiki in detail.
 - [ Android Send Image ](https://github.com/SunnerLi/ImageSocket_Android/wiki)
 - [Python Receive Image](https://github.com/SunnerLi/ImageSocket_Python/wiki)    
 </br>   
 </br>    
 Install 
---------------------
+--------------------    
 Python:
 ```
 sudo pip install "https://github.com/sunnerli/ImageSocket_Python/tarball/0.0.1"
