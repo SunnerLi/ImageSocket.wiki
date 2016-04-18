@@ -25,3 +25,18 @@ Please check the wiki in detail.
 - [ Android Send Image ](https://github.com/SunnerLi/ImageSocket_Android/wiki)
 - [Python Receive Image](https://github.com/SunnerLi/ImageSocket_Python/wiki)
 
+
+Install 
+--------------------
+Python:
+```
+sudo pip install "https://github.com/sunnerli/ImageSocket_Python/tarball/0.0.1"
+```   
+Android(Gradle):
+```gradle
+dependencies {
+    compile 'com.android.support:appcompat-v7:23.2.1'
+    compile 'com.sunner.imagesocket:imagesocket:0.0.1'
+}
+```
+Please check the detail in the submodule readme.
