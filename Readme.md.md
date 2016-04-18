@@ -17,13 +17,13 @@ transfer the image in a easy way!</br>
 Contain
 ---------------------
 * Android_Example: There is one example to show how to send image
-* PC_Example     : There're two python script show how to receive the image from phone
+* PC_Example     : There're two python script show how to receive the image from phone    
 
 Usage
 ---------------------
 Please check the wiki in detail.
 - [ Android Send Image ](https://github.com/SunnerLi/ImageSocket_Android/wiki)
-- [Python Receive Image](https://github.com/SunnerLi/ImageSocket_Python/wiki)
+- [Python Receive Image](https://github.com/SunnerLi/ImageSocket_Python/wiki)    
 
 
 Install 
@@ -40,3 +40,38 @@ dependencies {
 }
 ```
 Please check the detail in the submodule readme.
+</br>   
+
+Make It Better 
+--------------------
+This project is the example that show how to use. You should go to the following link if you want to improve or add the new function to the ImageSocket plugin.
+- [ Android Develop project ](https://github.com/SunnerLi/ImageSocket_Android/wiki)
+- [ Python Develop project  ](https://github.com/SunnerLi/ImageSocket_Python/wiki)    
+
+</br>   
+Contributer 
+--------------------
+* SunnerLi - <a6214123@gmail.com>
+    </br>    
+    </br>    
+    </br>    
+    
+License
+---------------------
+    The MIT License (MIT)
+    Copyright (c) 2016 - SunnerLi
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy of this software 
+    and associated   documentation files (the "Software"), to deal in the Software without 
+    restriction, including without limitation the rights to use, copy, modify, merge, publish, 
+    distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom 
+    the Software is furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all copies or 
+    substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING 
+    BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND 
+    NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, 
+    DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, 
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
