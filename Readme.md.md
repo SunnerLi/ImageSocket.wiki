@@ -17,7 +17,7 @@ transfer the image in a easy way!</br>
 Contain
 ---------------------
 * Android_Example: There is one example to show how to send image
-* PC_Example \ \ : There're two python script show how to receive the image from phone
+* PC_Example     : There're two python script show how to receive the image from phone
 
 Usage
 ---------------------
