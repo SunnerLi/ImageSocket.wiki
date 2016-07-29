@@ -4,38 +4,40 @@
 ![Packagist](https://github.com/SunnerLi/ImageSocket/blob/master/Image/logo.jpeg)</br>   
 
 The Android / Python plugin that can used to send the image rapidly.
-</br>   
-</br>    
+    
+    
+     
 Abstract
 ---------------------
 This project provide a new class `ImageSocket`. As the usual, you can easily transfer the string.
 But It's not easy to transfer the image with a few code. On the Android platform, Google provide 
 TCP & UDP two WiFi method to pass information. One the other hand, the python platform provide 
 socket pachage to receive the infomation. This project build a basic API that the developer can 
-transfer the image in a easy way!</br>   
-</br>   
-</br>    
+transfer the image in a easy way!    
+    
+    
+     
 Demo
 ---------------------
-[![Packagist](https://github.com/SunnerLi/ImageSocket/blob/master/Image/TCP.jpg)]()
-[![Packagist](https://github.com/SunnerLi/ImageSocket/blob/master/Image/UDP.jpg)]()
-</br>   
-</br>    
+(Skip)    
+    
+    
+    
 Contain
 ---------------------
 * Android_Example: There is one example to show how to send image
 * PC_Example     : There're two python script show how to receive the image from phone    
-
-</br>   
-</br>
+    
+    
+    
 Usage
 ---------------------  
 Please check the wiki in detail.
 - [ Android Send Image ](https://github.com/SunnerLi/ImageSocket_Android/wiki)
 - [Python Receive Image](https://github.com/SunnerLi/ImageSocket_Python/wiki)    
-
-</br>   
-</br>    
+    
+    
+     
 Install 
 --------------------    
 Python:
