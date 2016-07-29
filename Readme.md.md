@@ -54,6 +54,7 @@ dependencies {
 Please check the detail in the submodule readme.    
     
     
+    
 Make It Better 
 --------------------
 This project is the example that show how to use. You should go to the following link if you want to improve or add the new function to the ImageSocket plugin.
@@ -61,14 +62,17 @@ This project is the example that show how to use. You should go to the following
 - [ Python Develop project  ](https://github.com/SunnerLi/ImageSocket_Python)    
     
       
+    
 Contributer    
 --------------------
 * SunnerLi - <a6214123@gmail.com>
     
     
+    
 Version    
 --------------------
 1.0.0 (stable)    
+    
     
     
 License
