@@ -42,13 +42,18 @@ Install
 --------------------    
 Python:
 ```
-sudo pip install "https://github.com/sunnerli/ImageSocket_Python/tarball/0.0.1"
+sudo pip install "https://github.com/sunnerli/ImageSocket_Python/tarball/1.0.0"
 ```   
+or    
+```
+sudo pip install ImageSocket --update
+```
+    
 Android(Gradle):
 ```gradle
 dependencies {
     compile 'com.android.support:appcompat-v7:23.2.1'
-    compile 'com.sunner.imagesocket:imagesocket:0.0.1'
+    compile 'com.sunner.imagesocket:imagesocket:1.0.0'
 }
 ```
 Please check the detail in the submodule readme.    
